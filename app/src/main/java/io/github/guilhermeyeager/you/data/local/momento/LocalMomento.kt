@@ -1,4 +1,4 @@
-package io.github.guilhermeyeager.you.data.local
+package io.github.guilhermeyeager.you.data.local.momento
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey
